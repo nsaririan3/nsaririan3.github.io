@@ -1,7 +1,7 @@
 {
   "metadata": {
     "totalCount": 100,
-    "lastUpdated": "2026-12-22T08:11:53.062486Z",
+    "lastUpdated": "2026-12-22T16:19:27.522498Z",
     "keywords": [
       "machine learning",
       "natural language processing",
@@ -9,6 +9,47 @@
     ]
   },
   "papers": [
+    {
+      "arxivId": "2612.35472v1",
+      "title": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
+      "authors": [
+        "Surabhi Luthra",
+        "Tenzan Araki",
+        "Armands Strikis",
+        "Dan E. Browne",
+        "Joseph F. Goodwin"
+      ],
+      "abstract": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards scalable fault-tolerant quantum computation, and naturally provide the non-local connectivity required by high-rate quantum low-density parity-check (qLDPC) codes. However, inter-module stabiliser measurements mediated by photons rely on probabilistic heralded entanglement generation, complicating the synchronisation of quantum error-correction (QEC) cycles. To address this, we introduce a multi-level framework for scheduling the syndrome extraction of qLDPC codes in such architectures. At the circuit level, we formulate the partitioning of stabiliser measurements into parallel executable subsets as a strong hypergraph-colouring problem. Within each subset, heralded entanglement-generation trials are parallelised subject to hardware constraints, and successfully generated Bell pairs are fused to perform Shor-style syndrome extraction. We then compare four heuristic strategies for deciding when to switch between subsets, ranging from fixed cut-off times to adaptive rules that use real-time information about previous yields and unsuccessful checks. We evaluate the framework for rotated surface, hyperbolic surface, and bivariate bicycle codes using a circuit-level noise model motivated by trapped-ion architectures based upon cavity-enhanced heralded entanglement generation. We find that the best strategy depends on how long the local operations used to measure each check take. When these operations are fast, measuring the same check several times within a subset is most strongly associated with higher logical error rates, whereas when they are slow, longer rounds are. These results inform the co-design of hardware, codes, and schedulers for distributed QEC.",
+      "publishedDate": "2026-12-21",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35472v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.35472v1",
+      "category": "quant-ph"
+    },
+    {
+      "arxivId": "2612.35431v1",
+      "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
+      "authors": [
+        "Angan Mukherjee",
+        "Victor M. Zavala"
+      ],
+      "abstract": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within complex physical structures. We propose a variational inference (VI) framework for PCML models (VI-PCML) that simultaneously estimates parameters and quantifies their uncertainty through a single optimization problem (a stochastic programming problem) that enforces the physics exactly for different parameter realizations. We also present a second-order method that solves a sequence of sample average approximations of the VI problem using a trust-region algorithm. We demonstrate the framework on a microkinetic model for CO oxidation, a continuous stirred-tank reactor, a membrane filtration process, and a vapor-liquid equilibrium model; here, the NNs learn unknown kinetic, fouling, and thermodynamic relations. We show that the second-order method converges in all case studies and requires about 27 times less computing time than the first-order Adam method on the same sample sets. We also find that VI-PCML recovers the physical parameters in the presence of NN closures, whereas incorrect physics lead to biased and overconfident posteriors, and that quantifying the uncertainty of the NN components remains challenging.",
+      "publishedDate": "2026-12-21",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35431v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.35431v1",
+      "category": "stat.ML"
+    },
+    {
+      "arxivId": "2612.35342v1",
+      "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
+      "authors": [
+        "Eric Guiffo Kaigom"
+      ],
+      "abstract": "Digital twins (DTs) are increasingly extended with Artificial Intelligence/Machine Learning (AI/ML). A core objective being pursued using these smart DTs is to enable prediction, adaptation, and decision making in societal, industrial, and environmental applications. However, intelligence is still commonly implemented as an added model function instead of an architectural property. As a consequence, the transition from smart capabilities, such as learning and reasoning, to governable action remains insufficiently explored. This paper introduces the Cognitive Agentic Digital Twin (caDT) as an actionable and governed extension of smart DTs. AI/ML capabilities are translated into a six-layer architecture, reusable structures for DT design, and runtime engines based on microservices. Within the proposed architectural framework, in which design patterns are leveraged to organize and deploy AI/ML capabilities in a governed manner, operational grounding, contextual interpretation, and decision composition are kept distinct but connected. Explicit evidence and decision flows are enabled to this end. Action release is qualified through compliance factors: evidence validity, confidence, operational feasibility, and execution permission. The integrated workflow is demonstrated through an application-driven robotic inspection. An assurance-driven ablation across 25 evaluations of candidate actions is conducted. A reduction in the rate of releases of inadmissible actions from 100% to 22.22% is observed. Actionability is reframed by the caDT as a capacity for governed autonomy. An architectural basis is provided for enabling collective intelligence across socio-technical ecosystems.",
+      "publishedDate": "2026-12-21",
+      "pdfUrl": "https://arxiv.org/pdf/2612.35342v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.35342v1",
+      "category": "cs.AI"
+    },
     {
       "arxivId": "2612.35271v1",
       "title": "Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR",
@@ -1726,47 +1767,6 @@
       "pdfUrl": "https://arxiv.org/pdf/2612.31034v1",
       "summaryUrl": "https://arxiv.org/abs/2612.31034v1",
       "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.30896v1",
-      "title": "AIEHalide: Compiling Halide to Spatial NPU Dataflow with Constrained Autoscheduling",
-      "authors": [
-        "Abnikant Singh",
-        "Suresh Purini"
-      ],
-      "abstract": "AMD XDNA(TM) neural processing units (NPUs) are integrated into general-purpose processors such as Ryzen(TM) AI, delivering high performance-per-watt for machine-learning and image-processing pipelines. It is a spatial array of tiles, each hosting a VLIW processor with SIMD execution units and 64 KB of scratchpad, interconnected by a programmable network for explicit dataflow. High throughput requires careful programming: computation distributed across tiles, data movement staged through a three-level scratchpad hierarchy, and intra-tile SIMD pipelines fully utilized, all under hard scratchpad-capacity constraints. IRON provides a close-to-metal Python programming model with full control over dataflow topology, DMA descriptors, and tile placement. A complementary high-level path is missing: one that maps programs onto this architecture, automates tile placement and data plumbing, and ports cleanly across hardware generations. We present AIEHalide, to our knowledge the first compiler that maps Halide programs onto spatial dataflow NPUs. Pipeline stages become compute tiles, and producer-consumer edges become streaming channels. Scheduling directives control tile sizes, core mappings, and data layouts, and the algorithm-schedule separation provides cross-generation portability. The compiler derives DMA descriptors, buffer depths, and host sequences, emitting MLIR through the mlir-aie toolchain. An autoscheduler searches tile geometries, buffer depths, and data layouts under compile-or-fail scratchpad and channel constraints. On two NPU generations the same Halide source achieves int8 GEMM throughput of 5.42 TOPS on XDNA (53% of peak) and 25.46 TOPS on XDNA 2 (62% of peak), reducing user code by $2.8\\times$. Beyond GEMM, 43 operators, including multi-stage stencil and normalization pipelines, compile and pass verification on both generations with no source changes.",
-      "publishedDate": "2026-12-18",
-      "pdfUrl": "https://arxiv.org/pdf/2612.30896v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.30896v1",
-      "category": "cs.DC"
-    },
-    {
-      "arxivId": "2612.30850v1",
-      "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
-      "authors": [
-        "Sacha Bernheim",
-        "Bart van der Vecht",
-        "Davide Ferrari",
-        "Diego Rivera",
-        "Stephanie Wehner"
-      ],
-      "abstract": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints. While Qoala and QNodeOS provide programming and execution abstractions for such applications, there is no compiler infrastructure that systematically lowers Qoala programs to executable node-level code while enabling optimization.   We present the first end-to-end compiler pipeline for Qoala quantum internet programs, built on an MLIR-based multi-IR architecture aligned with the Qoala execution model. On top of this pipeline we implement optimization passes and static analyses that target the dominant fidelity-loss mechanism in this setting --- qubit idle time during entanglement generation and classical communication.   We evaluate the compiler on a rotation-merging benchmark, blind quantum computing with both teleportation and remote state preparation, a ping-pong teleportation benchmark, and a multi-node GHZ-state generation benchmark, using density-matrix simulation and correlating the simulated success probability or correlation rate with our static metrics. Block reordering yields measurable fidelity gains in latency-dominated regimes, where qubit idle time during entanglement generation dominates the error budget, while compilation overhead remains modest. The IR-derived ESP reproduces the qualitative optimized vs unoptimized gap observed in simulation, making static analysis a practical proxy when comparing compilation strategies before running full-stack simulation.",
-      "publishedDate": "2026-12-18",
-      "pdfUrl": "https://arxiv.org/pdf/2612.30850v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.30850v1",
-      "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.30833v1",
-      "title": "From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us",
-      "authors": [
-        "Chenxi Dong"
-      ],
-      "abstract": "Schools and universities hold large amounts of observational data, including student records, surveys, and learning-platform logs. Analysts often use one table to answer two different questions: which features predict an outcome, and how the outcome would change if a feature were altered. We organize the analysis into three steps, each answering its own question. Step 1 measures marginal association via Pearson correlation or, equivalently, univariate regression. Step 2 adjusts for observed covariates, first linearly via Frisch-Waugh-Lovell (FWL) partialling-out and then flexibly via double/debiased machine learning (DML) on held-out folds. Step 3 specifies the causal graph and identification assumptions needed to read an adjusted slope as an interventional effect. In a simulated cohort with a known structural effect (theta_0 = 2.00 exam points per weekly study hour), we derive each target in closed form: marginal regression targets 5.00, linear adjustment 3.44, and DML 2.00. Across 100 Monte Carlo cohorts, 92% of DML confidence intervals cover the truth, compared with 0% for both linear estimators, though an unbiased average slope can still hide diminishing returns. A second simulation constructs three temporally valid data-generating processes (prior motivation confounding, later motivation mediation, and unmeasured prior preparation) that yield the same joint distribution P(W, X, Y) but imply causal effects of +2.00, +5.00, and 0.00. Written as a tutorial for educational researchers, the paper concludes with a reporting checklist that keeps the three questions separate in empirical work.",
-      "publishedDate": "2026-12-18",
-      "pdfUrl": "https://arxiv.org/pdf/2612.30833v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.30833v1",
-      "category": "cs.LG"
     }
   ]
 }
