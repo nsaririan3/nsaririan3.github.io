@@ -1,6 +1,406 @@
 {
   "papers": [
     {
+      "arxivId": "2612.42499v1",
+      "title": "USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset",
+      "authors": [
+        "Kiran Lekkala",
+        "Henghui Bao",
+        "Peixu Cai",
+        "Wei Zer Lim",
+        "Chen Liu",
+        "Laurent Itti"
+      ],
+      "abstract": "In this paper, we introduce the USCILab3D dataset, a large-scale, annotated outdoor dataset designed for versatile applications across multiple domains, including computer vision, robotics, and machine learning. The dataset was acquired using a mobile robot equipped with 5 cameras and a 32-beam, $360^{\\circ}$ scanning LIDAR. The robot was teleoperated, over the course of a year and under a variety of weather and lighting conditions, through a rich variety of paths within the USC campus (229 acres = $\\sim 92.7$ hectares). The raw data was annotated using state-of-the-art large foundation models, and processed to provide multi-view imagery, 3D reconstructions, semantically-annotated images and point clouds (267 semantic categories), and text descriptions of images and objects within. The dataset also offers a diverse array of complex analyses using pose-stamping and trajectory data. In sum, the dataset offers 1.4M point clouds and 10M images ($\\sim 6$TB of data). Despite covering a narrower geographical scope compared to a whole-city dataset, our dataset prioritizes intricate intersections along with denser multi-view scene images and semantic point clouds, enabling more precise 3D labelling and facilitating a broader spectrum of 3D vision tasks. For dataset access and project details, see https://sites.google.com/view/uscilab3d/",
+      "publishedDate": "2026-12-26",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42499v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42499v1",
+      "category": "cs.CV"
+    },
+    {
+      "arxivId": "2612.42463v1",
+      "title": "BinVulGen: Automatic Generation of Vulnerability Datasets by Certified Injection of Defects Using LLMs",
+      "authors": [
+        "Sima Arasteh",
+        "Pegah Jandaghi",
+        "Aaron Portnoy",
+        "Mukund Raghothaman",
+        "Christophe Hauser"
+      ],
+      "abstract": "The application of machine learning to vulnerability discovery requires large, representative training datasets. Creating such datasets, however, is often the most time-consuming part of developing and benchmarking vulnerability detection tools. Existing approaches rely on laborious manual curation of historical vulnerabilities or include synthetic codebases with artificially injected bugs. Recent efforts have attempted to automate this process, but these automation systems cannot guarantee that the resulting codebases compile or that the injected bugs are certified as exploitable vulnerabilities. Consequently, current datasets are either too small for effective training, unrepresentative of real-world bugs, or compromised by uncompilable and unverified samples. We introduce BinVulGen, an automated system that constructs a large dataset of vulnerable real-world programs, guaranteeing successful compilation and the validated presence of a specific vulnerability type. BinVulGen leverages large language models (LLMs) to inject realistic vulnerabilities into existing real-world functions, and certifies the presence of the vulnerability in the modified functions by performing differential fuzzing of the original and mutated versions.Using this pipeline, we construct a dataset of 5,402 vulnerable samples spanning both source code and binary representations, covering six vulnerability classes: heap-use-after-free (CWE-416), double-free (CWE-415), stack buffer overflow (CWE-121), heap buffer overflow (CWE-122), memory leaks (CWE-401), and invalid heap frees (CWE-590). We further validate the utility of this dataset by training four state-of-the-art machine learning-based vulnerability detection models, two operating at the source code level and two at the binary level; evaluation on both synthetic and real-world vulnerability datasets demonstrates the effectiveness of our approach.",
+      "publishedDate": "2026-12-26",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42463v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42463v1",
+      "category": "cs.CR"
+    },
+    {
+      "arxivId": "2612.42430v1",
+      "title": "OpenPAL: An Open Pet and Animal Longitudinal Data Standard",
+      "authors": [
+        "Mingcheng Zhu",
+        "Jinning Liang"
+      ],
+      "abstract": "Animal health and behaviour research is accumulating rich public wearable, bioacoustic, and clinical datasets, yet lacks a shared machine-learning data standard. Because each archive invents its own folder layout, identity rules, and split conventions, teams repeatedly rewrite fragile loading scripts while silent data flaws distort model evaluations. We introduce OpenPAL, an open, Parquet-native longitudinal data standard and Python toolchain that separates archival records from declarative machine-learning task rules. OpenPAL stores animal identities, study sessions, immutable native-rate signals, and annotations in linked tables, combining straightforward multi-dataset reuse with built-in quality, leakage, and licence checks. Applied across fifteen public companion-animal and livestock datasets spanning inertial sensors, bioacoustics, and activity logs, OpenPAL supports compact adapters, exports Croissant metadata, cuts multi-corpus script code by three-quarters in a three-corpus comparison, and adds 6% validation overhead over native Parquet. Pooling three related canine vocalisation corpora shows that identical recordings and individual animals can be shared across releases. In a constructed four-breed task, removing exact duplicates leaves accuracy on one shared dog's test clips at 96%, whereas identity-aware filtering lowers it to 46%. Separately, signal hashing flags identical feline accelerometer segments carrying different behaviour labels missed by file checksums, and keeping observation counts halves daily activity error from 47% to 22%.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42430v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42430v1",
+      "category": "cs.LG"
+    },
+    {
+      "arxivId": "2612.42420v1",
+      "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles",
+      "authors": [
+        "Diego Alejandro Manrique-Cabezas",
+        "Guberney Mu\u00f1et\u00f3n-Santa",
+        "Andr\u00e9s Marino \u00c1lvarez-Meza"
+      ],
+      "abstract": "Unemployment rates underpin policymakers' decisions. Yet short seasonal series hinder joint accuracy and explanation. We introduce a pooled seasonal autoregressive-neural hybrid (PSANH) forecaster that learns each economy's seasonality for accurate, explainable forecasts. Its four components are: (i) data-driven starting levels for seasonality; (ii) a pooled hybrid forecaster; (iii) post-hoc lenses: Shapley shares per input group and Hamiltonian (rotation and damping) planes of observed cycles; and (iv) conformal intervals from past group errors. Changes in 28 economies' unemployment (ILOSTAT, Eurostat) were scored against seven statistical, machine-learning and neural baselines, with interval coverage and a map (local biplot) of forecast explanations. On 2023-2025, its four-quarter path error (0.399 percentage points) was lowest, though inseparable from a seasonal autoregressive model's or boosting's; intervals beyond one quarter were too wide. Contributions plus a no-input forecast equal each forecast. PSANH offers competitive one-year paths and a decomposable forecast.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42420v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42420v1",
+      "category": "cs.LG"
+    },
+    {
+      "arxivId": "2612.42330v1",
+      "title": "The Do-No-Harm Contract: Towards Modular Updating in Machine Learning Pipelines",
+      "authors": [
+        "Axel Benyamine",
+        "Eug\u00e8ne Berta",
+        "Alain Durmus",
+        "Francis Bach",
+        "Michael I. Jordan"
+      ],
+      "abstract": "Machine learning systems are increasingly assembled into pipelines, particularly in agentic systems, where the outputs of one model are consumed by other models and by decision makers. Each module in such a pipeline is updated on its own schedule, often silently, and an update that improves a module by its own metric can degrade the systems that depend on it. We study this general problem in an idealized setting involving a module that issues probabilistic forecasts that are used by downstream decision makers that the forecaster neither sees nor controls. We ask when the forecaster can update its model without harming any of these users, and how it can check this on its own data. We model each user as an agent who knows how the forecast quantity and her own side information generate her target, trusts the forecast, and takes the optimal action it induces. Every such downstream problem induces a proper scoring rule on the forecast, so that the user's expected loss splits into a calibration and a refinement term for a score the forecaster does not know. Asking the new forecast to be calibrated controls the first term. For the second, the exact requirement is Blackwell dominance, which is hard to check from data. Because the new forecast is built by a team that has access to the old one, we can ask for a stronger requirement that can be checked on data. We derive a do-no-harm contract: a single equality stating that the new forecast is the conditional law of the outcome given both forecasts and the side information. It guarantees that no user is worse off, and the side information can be dropped when it adds nothing about the forecast quantity beyond the two forecasts. Violations of the contract can be detected with any strictly proper score, and an approximate version can be certified from samples for restricted classes of users.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42330v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42330v1",
+      "category": "cs.LG"
+    },
+    {
+      "arxivId": "2612.42322v1",
+      "title": "Definition of Quantum Microservices: API Contracts, Reference Architecture, and Cloud Deployment for Hybrid Quantum-Classical Computing",
+      "authors": [
+        "Enrique Moguel",
+        "Jaime Alvarado-Valiente",
+        "Javier Romero-Alvarez",
+        "Jose Garcia-Alonso",
+        "Juan M. Murillo"
+      ],
+      "abstract": "Quantum computing platforms make quantum processors accessible through cloud interfaces, but access to hardware does not in itself provide the abstractions needed to build reusable, interoperable software services. Service-Oriented Quantum (SOQ) positions quantum capabilities as first-class participants in service-oriented systems, offering a foundation for integrating quantum and classical functionality. This technical report translates that perspective into a practical engineering model. We define quantum services and distinguish them from circuits, provider jobs, and microservices; explain how to delimit their functionality and describe their contracts; and propose a reference architecture that separates service interfaces, hybrid execution, provider adaptation, and operational governance. We specify a versioned execution profile, an asynchronous invocation protocol, and explicit result quality, provenance, and resource accounting. A publication procedure combines API specifications with continuous deployment practices. Illustrative examples of quantum sampling, integer factorization, and route optimization show how applications can consume such services without directly managing quantum hardware. Finally, the report identifies the remaining research opportunities needed to move from functional prototypes to dependable quantum service ecosystems.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42322v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42322v1",
+      "category": "cs.SE"
+    },
+    {
+      "arxivId": "2612.42282v1",
+      "title": "Resource-Efficient Distributed Quantum Computing with Adaptive Encoding, Re-mapping, and Risk-Aware Allocation",
+      "authors": [
+        "Beig Rajibul Hasan",
+        "Ranjani Sundaram",
+        "Himanshu Gupta"
+      ],
+      "abstract": "Distributing quantum circuits across heterogeneous processors offers a path toward scaling fault-tolerant quantum computing. However, managing physical qubit overhead while satisfying strict logical error targets remains a critical bottleneck. We introduce the Error-Aware Distributed Quantum Computing problem, a unified framework for minimizing the physical footprint of distributed circuits under global error and per-processor capacity constraints. An aggregation model frames single-qubit allocation as a structured Generalized Assignment Problem. Within this model, we establish optimality in several hardware-specific cases for an allocation algorithm that prioritizes processors with lower physical error rates. We also consider the generalized setting of multi-qubit block-encodings, which introduce sub-additive costs and non-monotonic scaling that break standard assignment frameworks, necessitating a density-aware algorithm to exploit synergistic resource efficiencies. For both single- and multi-qubit encoding, we develop dynamic re-encoding and re-mapping across execution windows, accounting for transition costs. We evaluate our framework on synthetic circuits and benchmarks for the quantum Fourier transform, quantum phase estimation, and Greenberger-Horne-Zeilinger state preparation across heterogeneous network topologies. Across benchmarks, mean reductions in time-averaged physical-qubit occupancy are 20.2% for single-qubit encoding and 5.9% for multi-qubit encoding, relative to corresponding idle-aware static references. The framework connects quantum error correction with classical resource optimization.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42282v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42282v1",
+      "category": "cs.ET"
+    },
+    {
+      "arxivId": "2612.42249v1",
+      "title": "Magnetic Interatomic Potentials with Equivariant Cartesian Tensor Networks",
+      "authors": [
+        "Mingxiang Zhang",
+        "Yang Zhou",
+        "Qun Chen",
+        "Longjiang Deng",
+        "Mingjian Wen"
+      ],
+      "abstract": "The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order. Capturing this interplay in atomistic simulations remains challenging owing to the complexity of magnetic interactions and their dependence on the local atomic environment. Here we introduce CarNet-M, a machine learning interatomic potential for both magnetic and nonmagnetic systems. The model represents atomic environments and local magnetic moments using irreducible Cartesian tensors, respecting spatial and time-reversal symmetries. When all magnetic moments vanish, it naturally reduces to its nonmagnetic counterpart, enabling pretraining without magnetic moment labels. CarNet-M accurately predicts energies, atomic and magnetic forces, and stresses across diverse magnetic materials, outperforming existing magnetic potentials on FeAl, CrN, and FePd benchmarks. In iron, it captures the influence of atomic motion on the Curie temperature and, with targeted refinement, the pressure-induced bcc--hcp magnetostructural transition. Remarkably, pretraining on MatPES without magnetic moment labels recovers much of the benefit of explicit magnetic pretraining when finetuning on iron, even for predicting energy differences between magnetic states at fixed atomic geometry. These findings open a route to developing magnetic interatomic potentials by leveraging existing large-scale atomistic datasets.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42249v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42249v1",
+      "category": "cond-mat.mtrl-sci"
+    },
+    {
+      "arxivId": "2612.42235v1",
+      "title": "Inter-Module Surface-Code Communication at Full Distance with $\\boldsymbol{d}$ Noisy Links and $\\boldsymbol{d/2}$ Rounds",
+      "authors": [
+        "Yuga Hirai",
+        "Yasunari Suzuki"
+      ],
+      "abstract": "Modular architectures are a promising route to large-scale fault-tolerant quantum computers. However, the links between modules are much noisier than the gates within a module, so the number of inter-module links and rounds should be kept small. In the surface code, conventional inter-module lattice surgery requires $2d$ noisy links per round and $d$ rounds of syndrome extraction to preserve the full fault distance $d$. Although extensive efforts have been made to reduce the number of links, they cannot preserve the full fault distance, require more than $d$ links, or require $d$ syndrome-extraction rounds. Moreover, the existing literature mainly focuses on inter-module lattice surgery, and the applicability of these techniques to boundary-connected surface codes has not been well studied. Here, we propose inter-module surface-code communication protocols that require only $d$ noisy links per round and $d/2$ syndrome-extraction rounds while preserving the full fault distance. To reduce noisy links and syndrome-extraction rounds, we use the hex-grid implementation of the surface code and temporally encoded lattice surgery. This combination also keeps the decoding graphs matchable. We also show that our interfaces can be applied to boundary-connected surface codes to implement hyperbolic surface codes. Although there are weight-six and weight-eight stabilizers that span multiple modules, we provide syndrome-extraction circuits on a hex-grid lattice that preserve the fault distance with only four layers of CNOT gates. We numerically evaluate their logical error rates under circuit-level noise models and explore several physical interfaces, such as long-range couplers with direct CNOT gates and Bell-pair links that support asynchronous Bell-pair generation or Bell measurements.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42235v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42235v1",
+      "category": "quant-ph"
+    },
+    {
+      "arxivId": "2612.42189v1",
+      "title": "On the Difficulty of Linearizing the Allen-Cahn Equation for Quantum Acceleration",
+      "authors": [
+        "Katsuhiro Endo"
+      ],
+      "abstract": "Linearization is one of the main methods for efficiently simulating nonlinear systems on a quantum computer. By embedding the original state variables in a higher-dimensional space, linearization allows us to represent the time evolution as linear dynamics while retaining the nonlinearity of the original system. Although simulations of nonlinear systems by linearization have met with some success, it has been reported that, for certain equations or under certain conditions, linearization fails to reproduce the original nonlinear dynamics accurately. In this study, we show that, under a wide range of conditions, simulating the Allen-Cahn equation by linearization requires a space whose dimension grows at least exponentially with the number of original state variables or the prediction horizon. In particular, we found that the same result holds even when we seek to predict only the expectation value of the variable at each grid point, without requiring the full state to be reproduced. Since such exponential growth in dimension may hinder quantum acceleration, our results suggest that, to simulate the Allen-Cahn equation efficiently on a quantum computer, it is necessary to develop new quantum algorithms that go beyond the framework of conventional linearization methods.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42189v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42189v1",
+      "category": "quant-ph"
+    },
+    {
+      "arxivId": "2612.42182v1",
+      "title": "A Quantum-Accelerated Grassmannian Framework for Data Analysis",
+      "authors": [
+        "Xiang Xiang Wang",
+        "Hsuan-Cheng Wu",
+        "Xiantao Li",
+        "Guo-Wei Wei"
+      ],
+      "abstract": "Grassmannian representations take data analysis beyond Euclidean space: each data object is encoded as a linear subspace, a point on the Grassmannian, and objects are compared through the geometry of this curved space. When the subspaces are built from spectral invariants of persistent Laplacians, this requires the smallest positive eigenvalue of every Laplacian in a filtration, a large number of sparse eigenvalue problems. We propose QuantumGrassTop, a hybrid framework that delegates these problems to a quantum algorithm and keeps all other steps classical. Quantum eigenvalue algorithms usually target the smallest eigenvalue of a matrix, but for a persistent Laplacian of order zero this is always zero, not the one needed. For these Laplacians, we show that adding a low-rank matrix, at negligible classical cost, makes the required eigenvalue the smallest one, and that each problem separates into blocks given by the connected components. On 16,353 viral genomes, we show that this eigenvalue is an effective feature for classification and determine how accurately it must be computed. In an ideal classical simulation on the same genomes, a quantum algorithm based on singular value transformation reaches this accuracy and leaves the classification essentially unchanged. Its number of queries grows more slowly with the matrix size than the operation counts of the classical solvers. A synthetic example, the detection of a pore in three-dimensional point clouds, uses persistent Laplacians of order one. Under a nominal cost model, the quantum computation is estimated to be cheaper than the classical solvers we tried for most of these clouds. These results indicate where quantum computation could accelerate the construction of Grassmannian representations.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42182v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42182v1",
+      "category": "quant-ph"
+    },
+    {
+      "arxivId": "2612.42144v1",
+      "title": "Large-eddy simulation of stochastically forced Burgers turbulence: subgrid-scale closures, discretisation effects and the role of shocks",
+      "authors": [
+        "Amirhossein Taran"
+      ],
+      "abstract": "The one-dimensional Burgers equation driven by a random force with a power-law spectrum is widely used to test subgrid-scale closures for large-eddy simulation (LES), including machine-learned ones. The present study examines what this benchmark measures. Direct numerical simulations on $8192$ points are the reference for $\\val{campaign.nles}$ LES on $64$ to $2048$ points. The LES vary the closure (Smagorinsky, dynamic Smagorinsky, dynamic Wong--Lilly, Deardorff, gradient, dynamic mixed, implicit WENO), the order of the conservative scheme, the discretisation of the subgrid term, the test filter and the forcing exponent. Since perturbations of a solution decay, simulations sharing the force and the initial state are compared point by point. The subgrid energy transfer is concentrated in the shocks, where the exact stress has the Smagorinsky form, and a closure acts as an artificial viscosity. A single-shock analysis shows that the dynamic procedure settles at the coefficient that spreads a shock over one grid spacing. This coefficient is set by the difference stencil and the test filter and does not involve an inertial range. The parameter-free analysis reproduces the dynamic Smagorinsky coefficients of the LES to within $\\val{shockcmp.les.maxdevall}\\,\\%$. Constants calibrated for three-dimensional turbulence give an eddy viscosity several times too small, and static closures with a suitable constant perform like dynamic ones. The order of the scheme and the discretisation of the subgrid term change the pointwise error more than the choice of dynamic closure. Thus, the benchmark tests shock capturing on a given grid rather than the modelling of a cascade. For machine-learned closures, the Smagorinsky model with its standard constant is a weak baseline, which a new closure can outperform by being more dissipative. Code and reference data are openly available.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42144v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42144v1",
+      "category": "physics.flu-dyn"
+    },
+    {
+      "arxivId": "2612.42117v1",
+      "title": "Learning Matter from Differentiable Nuclear Charge Measures with Exact Superposition Equivalence",
+      "authors": [
+        "Tianshang Shang",
+        "Yifei Wang",
+        "Hankun Li",
+        "Hongwei Du",
+        "Yongheng Li",
+        "Yongda Huang",
+        "Zefeng Li",
+        "Bonan Zhu",
+        "He Zhang",
+        "Chenglin Liu",
+        "Jiahui Liu",
+        "Ziheng Lu",
+        "Xin He"
+      ],
+      "abstract": "Machine-learned interatomic potentials (MLIPs) usually rely on fixed element labels, cannot enforce invariance under arbitrary nuclear-charge redistribution, and do not expose spatially resolved electrostatic response. We introduce superposition-equivalent MLIPs that treat nuclear charge as a continuous measure, making energies, forces, and probe responses invariant under charge merging, splitting, or insertion by construction. A regularized self-energy and analytic correction keep the energy finite and differentiable, enabling joint supervision of energies, forces, and grid-sampled electrostatic potentials (ESP) from one scalar energy without a separate prediction head. The model predicts ESP and density as probe derivatives, requires no element-specific lookup table, and generalizes across unseen elements and from water clusters to materials and proteins. This enables algebraically consistent, charge-response-aware MLIPs transferable across compositions.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42117v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42117v1",
+      "category": "physics.chem-ph"
+    },
+    {
+      "arxivId": "2612.42099v1",
+      "title": "Quantum Machine Learning: Promise, Reality, and Roadmap",
+      "authors": [
+        "Mostafizur Rahaman Laskar",
+        "Sajad Daei",
+        "Gabor Fodor",
+        "Mikael Skoglund"
+      ],
+      "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42099v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42099v1",
+      "category": "quant-ph"
+    },
+    {
+      "arxivId": "2612.42068v1",
+      "title": "Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures",
+      "authors": [
+        "Franklin H. Cho",
+        "Kevin Liz\u00e1rraga",
+        "Nguyen-Dan Chi",
+        "Soyoung Oh",
+        "Jinjoo Lee",
+        "Robert Ranecki",
+        "Caroline Hommel",
+        "Pierre Josse",
+        "We-hyo Soe",
+        "Lukas Spree",
+        "Christoph Wolf",
+        "Fabio Donati"
+      ],
+      "abstract": "Integrating molecular spins into spintronic and quantum devices often requires vertical architectures that place them between metal electrodes. However, metal proximity can alter or even quench molecular spins, and how this affects extended molecular films remains largely unexplored. Here, this issue is addressed by directly probing the spins of yttrium phthalocyanine double-decker (YPc$_2$) vertical heterostructures grown in ultra-high vacuum on a Cu(111) microstrip resonator. Surface-sensitive electron spin resonance reveals a complete quenching of the YPc$_2$ spins in films as thick as 15 monolayers ($\\approx$10 nm), far beyond the reach of interfacial hybridization. Conversely, five or more monolayers of diamagnetic zinc phthalocyanine (ZnPc) between Cu and YPc$_2$ preserve the spins of all YPc$_2$ layers. Similar effects occur upon deposition of a Cu top layer, as in the fabrication of a top electrode. Density functional theory and machine-learning force-field simulations reveal that Cu atoms diffusing from the metal into the film quench the radicals by charge transfer, a process that ZnPc hinders by raising the diffusion barrier. These findings indicate that preserving molecular spins, a prerequisite for their integration into functional spintronic and quantum devices, requires engineering interfaces that control not only the electronic coupling but also metal diffusion.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42068v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42068v1",
+      "category": "cond-mat.mes-hall"
+    },
+    {
+      "arxivId": "2612.42050v1",
+      "title": "Open PIM: A Benchmark for External PIM Cancellation and a Bridge Between Signal Processing and Machine Learning",
+      "authors": [
+        "Gleb Karpov",
+        "Svetlana Kuziakina",
+        "Alexander Ryabov",
+        "Evgeny Burnaev",
+        "Egor Shvetsov"
+      ],
+      "abstract": "Passive intermodulation (PIM) is a form of self-interference that can limit the performance of modern wireless systems. Digital PIM cancellation has been studied primarily within the signal-processing community, whereas the machine-learning community has extensively investigated a closely related problem class: learning nonlinear mappings with memory from sequential data. The two conceptually close research directions have largely evolved independently, using different terminology and lacking a widely adopted open benchmark for direct comparison. This paper aims to bridge this gap. We provide an accessible introduction to PIM cancellation for readers outside the signal-processing community and establish a common framework in which classical signal-processing model structures and neural network models can be described and compared. Using a common evaluation protocol, we compare neural network models and a polynomial Wiener-Hammerstein baseline on synthetic external-PIM data. The benchmark covers two and four transceiver channels. We find that RNN based model achieves the greatest mean cancellation on all three datasets.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.42050v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.42050v1",
+      "category": "cs.LG"
+    },
+    {
+      "arxivId": "2612.41931v1",
+      "title": "Charge-Transfer-Induced Superconductivity and Electric-Field-Driven Topological Superconducting Transition in van der Waals Heterostructure TbCl/ZrNCl",
+      "authors": [
+        "Zhiliang Wang",
+        "Yongheng Ge",
+        "Ziyi Chen",
+        "Jinyu Zou",
+        "Gang Xu"
+      ],
+      "abstract": "Realizing chiral topological superconductivity and its hallmark Majorana zero modes is a central goal in condensed-matter physics and topological quantum computation. Here we propose a Van der Waals heterostructure composed of the nondoped quantum anomalous Hall monolayer TbCl and the experimentally identified superconductor ZrNCl. This design is advantageous to overcome the problem of interfacial complexity, which have impeded progress in prior attempts. Using first-principles calculations, we characterize the topological band structure and reveal that the spontaneous charge transfer from TbCl to ZrNCl induces superconductivity in the heterostructure. By calculating the Bogoliubov-de Gennes Chern number, the electric-field-dependent superconducting topological phase diagram is established. A perpendicular electric field can drive the topologica transition from the $|\\mathcal{N}|=2$ phase to the $|\\mathcal{N}|=1$ phase that hosts a single chiral Majorana edge mode. Our results identify TbCl/ZrNCl as an intrinsic, atomically flat, and electrically tunable platform for chiral topological superconductivity and Majorana physics.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41931v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41931v1",
+      "category": "cond-mat.supr-con"
+    },
+    {
+      "arxivId": "2612.41928v1",
+      "title": "FADGS-PSS: Feature Augmentation on Divergent Geodesic Surface in the Pre-Shape Space",
+      "authors": [
+        "Gan Hu",
+        "Yuexing Han"
+      ],
+      "abstract": "While data augmentation is crucial in small-sample deep learning scenarios, existing methods often fail to produce sufficiently diverse and semantically consistent samples from limited data. To address the limitation, we propose a Feature Augmentation framework on Divergent Geodesic Surface in the Pre-Shape Space (FADGS-PSS) for the small-sample deep learning and machine learning. Our method introduces a controllable divergence factor to explore regions beyond the original data distribution and increase feature diversity. The divergence factor flexibly balances augmentation diversity and downstream confidence, which is a key trade-off in small-sample regimes. To ensure sample quality, a dual feature selection mechanism is also designed to prune low-confidence outliers and diversity-guided representative selection for downstream tasks. To the best of our knowledge, the proposed framework is the first work that systematically integrates the Geodesic surfaces with controllable divergence into general deep learning pipelines. Extensive experiments on multiple benchmarks demonstrate that incorporating the FADGS-PSS improves the performance of various deep architectures and classifiers in small-sample scenarios and outperforms existing feature augmentation methods. Visualizations further suggest that the augmented feature vectors retain semantic information from the original samples while exhibiting greater diversity.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41928v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41928v1",
+      "category": "cs.CV"
+    },
+    {
+      "arxivId": "2612.41888v1",
+      "title": "Optimal shot complexity for certifying gate updates in variational quantum machine learning",
+      "authors": [
+        "Boxuan Ai",
+        "Yueyue Shi",
+        "Pengfei Gao",
+        "Hongbao Liu"
+      ],
+      "abstract": "Training a variational quantum machine-learning model repeatedly reduces to deciding, from noisy measurement outcomes, whether an individual parameterized gate should be updated. Every such decision consumes shots, yet standard optimizers provide no finite-sample guarantee that an accepted step actually lowers the loss or that stopping is justified. For a linear readout with bounded per-shot outcomes, we give an adaptive procedure that, with probability at least $1-\u03b4$, either certifies that no gate improves the loss by more than a target resolution $\u03c4$, or returns a replacement improving it by at least $\u03c4/4$. For a gate whose local quadratic model has spectral gap $\u0394_j$, the shot cost scales, up to a logarithmic confidence factor, as the sum over gates of $1/[\u03c4(\u0394_j+\u03c4)]$, and each measurement scale is learned online without prior gap information. A matching minimax lower bound holds even when all gates vary simultaneously and remains valid under coherent joint queries. Accepted moves yield monotone fixed-tolerance progress and, under weak gate interactions, a global suboptimality bound. Simulations with up to $32$ gates and on a four-spin Ising model reproduce the predicted $1/\u03c4^{2}$ scaling and identify regimes where a fixed four-setting test is an inexpensive substitute for the full certificate.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41888v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41888v1",
+      "category": "cs.LG"
+    },
+    {
+      "arxivId": "2612.41805v1",
+      "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
+      "authors": [
+        "Zeyi Niu",
+        "Wei Huang",
+        "Zhuo Wang",
+        "Bo Qin",
+        "Yongqiang Sun",
+        "Zhaoyang Huo",
+        "Haofei Sun",
+        "Xinhai Han",
+        "Renlong Hang",
+        "Mu Mu"
+      ],
+      "abstract": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill. However, they often oversmooth inner core vortex structures and underestimate extreme TC intensities. This limitation may stem from systematic vortex damping in training reanalyses and the diluted weight of rare extremes during global optimization. Here we improve TC representation in the fifth generation ECMWF atmospheric reanalysis (ERA5) via observation constrained vortex reconstruction on a global 0.25 grid. We also strengthen model learning on extreme TC samples to build HITS-G, a global MLWP model based on a graph neural network (GNN) and Transformer architecture. Evaluations across 2024 and 2025 western North Pacific TCs show that HITS-G outperforms the ECMWF Integrated Forecasting System (ECMWF-IFS) in track skill and matches the ECMWF Artificial Intelligence Forecasting System (ECMWF-AIFS). For intensity, HITS-G substantially outperforms both ECMWF-IFS and ECMWF-AIFS while matching Google's WeatherNext Cyclones. It also captures intensity evolution and peak values across multiple rapid intensification and rapid weakening events. Crucially, near surface wind forecasts from HITS resolve compact inner core structures missed by other MLWP models and agree better with spaceborne synthetic aperture radar (SAR) observations. These results show that preserving intensity structure consistency in training data and increasing the optimization weight of extremes can markedly advance global MLWP forecasts of extreme TCs without finer grid resolution.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41805v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41805v1",
+      "category": "physics.ao-ph"
+    },
+    {
+      "arxivId": "2612.41625v1",
+      "title": "A First-Principles-Informed Kinetic and Thermodynamic Framework for Atmospheric-Pressure MOVPE of In$x$Ga${1-x}$N",
+      "authors": [
+        "Masataka Imura",
+        "Yuichi Ota"
+      ],
+      "abstract": "We combine hybrid-functional thermochemistry, kinetic modeling, and thermodynamics to study atmospheric-pressure (100 kPa) metal-organic vapor phase epitaxy (MOVPE) of coherent In$_x$Ga$_{1-x}$N superlattices with $x<0.25$. We distinguish calculated energetics from fitted growth parameters and model assumptions. Within the ideal-gas and bimolecular loss models tested, neither reversible In dimerization nor second-order condensation can explain the apparent 78-90 percent reduction in In incorporation efficiency relative to Ga while preserving the observed linear dependence of growth rate on precursor flow. This result holds for both calculated and experimental In$_2$ dissociation energies. Linearity alone cannot distinguish first-order In loss in the gas phase from that at the surface. At 700-790 $^\\circ$C, H$_2$-assisted InN etching is thermodynamically favorable in H$_2$ ($\u0394G$ from -8.6 to -8.3 kcal/mol) but unfavorable in N$_2$ (+5.4 to +8.6 kcal/mol at an NH$_3$ partial pressure of 0.33 atm). At fixed effective In supply, a surface coverage model predicts a sublinear response of the In incorporation rate to Ga flow, $0 \\leq \\partial\\ln R_{\\rm In}/\\partial\\ln f_{\\rm Ga}<1$. Increasing Ga flow alone thus lowers $x$ unless In loss decreases with Ga flow. By contrast, scaling all precursor flows proportionally at fixed nominal V/III and vapor-phase In ratios raises $x$ by reducing the fraction of In lost to desorption. Density functional theory and machine-learning interatomic potentials, combined with harmonic phonon calculations in 72-atom cells, yield a strictly convex free energy and zero binodal driving force for $x<0.25$ at 700-790 $^\\circ$C under uniform coherent clamping on GaN(0001). These results do not establish stability in relaxed or In-rich films.",
+      "publishedDate": "2026-12-25",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41625v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41625v1",
+      "category": "cond-mat.mtrl-sci"
+    },
+    {
+      "arxivId": "2612.41565v1",
+      "title": "Measuring the calibration of non-binary ratings",
+      "authors": [
+        "Bhaktipriya Radharapu",
+        "Evangelia Spiliopoulou",
+        "Mark Tygert",
+        "Adina Williams"
+      ],
+      "abstract": "Many systems of ratings or gradings allow values other than only the 0 and 1 of binary ratings. Likert scales (integer values) and continuous ranges are common scales for ratings, for example. The divergence or similarity between responses from a large language model (LLM) and the ground truth typically yields results on a continuous range, not limited to 0 and 1, too. Limiting ratings to only 0 and 1 is standard in classical conceptions of \"calibration,\" so they clearly require some extensions to handle the many applications in which ratings are not necessarily binary. Calibration involves estimates of confidence in the ratings, such as those that a machine-learned model like an LLM can easily provide. Cumulative statistics developed for assessing the calibration of confidence levels for binary ratings turn out to extend to assessing the calibration of confidence in such non-binary ratings. In the binary case, a confidence of x% (where x is an arbitrary number from 0 to 100) is perfectly calibrated when x% of the associated ratings are correct and the rest are incorrect. Calibration of non-binary ratings can be defined similarly, based on any function measuring the divergence or difference between ratings. Recently developed cumulative methods can then measure such calibration, via graphs and statistics summarizing the graphs into scalar metrics.",
+      "publishedDate": "2026-12-24",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41565v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41565v1",
+      "category": "stat.ME"
+    },
+    {
+      "arxivId": "2612.41555v1",
+      "title": "Quantum Computing for Fluid Turbulence",
+      "authors": [
+        "Sachin S. Bharadwaj",
+        "J\u00f6rg Schumacher",
+        "Katepalli R. Sreenivasan",
+        "Sauro Succi"
+      ],
+      "abstract": "High fidelity simulation of fluid flows has a far-reaching impact in many applications. It includes the resolution of some long-standing and fundamental questions in the theory of turbulence. However, the computational resources required for such efforts are extensive. Here, we explore the possibility of employing the recent paradigm of quantum computing to simulate fluid turbulence. The lure of this new paradigm is the potentially exponential advantage in memory and speed, in comparison with classical computing. Quantum computing has recently witnessed considerable uptick in excitement. In this work, we give a succinct discussion of the progress made so far, with focus on fluid flows, accompanied by a list of challenges that require sustained efforts for progress. Quantum computing of fluid flows has a promising future, but the inherently nonlinear and dissipative nature of flows (in contrast to the linear and unitary nature of quantum mechanics) requires serious efforts towards resolving various bottlenecks. Also required is a synthesis of the progress made on theoretical, algorithmic and hardware fronts. In this paper, we consider these aspects and present certain critical details that have not yet attracted adequate attention. This article is intended to guide ongoing efforts for solving nonlinear problems on quantum computers, while also serving as a good starting point for entrants to the field. The article concludes with a perspective on the status of the field as a whole.",
+      "publishedDate": "2026-12-24",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41555v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41555v1",
+      "category": "physics.comp-ph"
+    },
+    {
+      "arxivId": "2612.41554v1",
+      "title": "Efficient borrowing from external data under exchangeability of conditional functionals",
+      "authors": [
+        "Zichun Xu",
+        "Ali Shojaie",
+        "Daniela Witten"
+      ],
+      "abstract": "We study estimation and inference for a finite-dimensional parameter by borrowing information from multiple heterogeneous data sources. Prior work in external borrowing requires that the source distributions align with the target distribution via shared conditional distributions or shared finite-dimensional parameters. However, these alignment conditions can be restrictive when heterogeneity across sources is more complex. In this work, we study efficient estimation when the target and source distributions share selected functionals of their conditional distributions, such as a conditional mean or conditional variance. Within this framework, we derive the semiparametric efficiency bound and characterize the efficiency gain attainable by borrowing from heterogeneous sources. We also provide a general construction of efficient estimators that incorporates all available data and accommodates flexible machine learning methods for nuisance estimation. We illustrate the theory in a variety of examples, including a causal effect estimation problem in which auxiliary outcomes enable more robust borrowing from multiple heterogeneous sources. We evaluate the finite-sample performance of the proposed estimator through numerical experiments and apply it to survey data to examine the association between statin use and fasting plasma glucose.",
+      "publishedDate": "2026-12-24",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41554v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41554v1",
+      "category": "stat.ME"
+    },
+    {
+      "arxivId": "2612.41530v1",
+      "title": "Probing semi-visible jets at the FCC-hh with interpretable machine learning",
+      "authors": [
+        "Yal\u00e7\u0131n G\u00fcler"
+      ],
+      "abstract": "Strongly coupled dark sectors with a leptophobic $Z'$ portal predict semi-visible jets, jets with an invisible component. We present, to our knowledge, the first detector-simulated sensitivity projection for $s$-channel semi-visible jets at the FCC-hh (100 TeV, 30 ab$^{-1}$), using Pythia 8 Hidden Valley showers and the Delphes FCC-hh card, without pileup. A window analysis, checked against the CMS cut flow at 13 TeV, gives expected significances and 95% CL limits in the $(m_{Z'}, r_{\\mathrm{inv}})$ plane, recast into the $(m_{Z'}, g_q)$ plane; the background includes $W/Z$ emission inside QCD dijet events, 26-27% of the total above 10 TeV. A sideband fit with a profiled background function reaches a local $5\u03c3$ significance at 19 of 30 grid points, up to 20 TeV for $r_{\\mathrm{inv}}\\leq0.3$, and excludes 22 (none at 30 TeV), provided the functional family describes the true background, which the simulation cannot establish at the required precision; with the degree chosen on the data and the quantified corrections applied, 17-19 remain. Counting with a known background gives 22 and 24; with an unconstrained 3% normalization uncertainty every mass is systematics-limited. A mass-windowed substructure classifier at 70% signal efficiency reduces the background by factors of 22-365 at three reference points and restores $Z>5$ at 21 points, but relies on $p_TD$ and constituent multiplicity, is sensitive to soft-constituent modelling and not demonstrated under pileup. SHAP attributions of the thirty classifiers map how discriminating information migrates between substructure and kinematic observables.",
+      "publishedDate": "2026-12-24",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41530v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41530v1",
+      "category": "hep-ph"
+    },
+    {
+      "arxivId": "2612.41496v1",
+      "title": "Climbing the Clifford Hierarchy II",
+      "authors": [
+        "Akash Bhople",
+        "Tefjol Pllaha",
+        "Diego Romero"
+      ],
+      "abstract": "The Clifford hierarchy plays a fundamental role in fault-tolerant quantum computation, yet its structure beyond the first few levels remains only partially understood. This paper significantly extends the framework of Bastioni et al. [6] by investigating successive square roots and controlled operations as mechanisms for constructing gates in higher levels. For a Hermitian gate $U$, the gate ${\\sf sq}_m(U) = {\\sf exp}(i\u03c0U/2^{m+1})$ generalizes the square root operation $\\widehat{U} = {\\sf sq}_1(U)$ considered in the earlier work. Sufficient conditions for hierarchy membership are established for successive square roots of Hermitian Clifford gates, together with bounds involving the residue space of their associated symplectic transformations. For Hermitian diagonal gates, an integer-valued representation of Boolean phase polynomials yields an exact characterization of the hierarchy levels attained by successive square roots, including bounds and attainability results. The interaction between successive square roots and controlled operations is also investigated. Beyond Clifford gates, controlled third-level permutation gates are studied, with exact-level results for certain staircase permutations reaching the fifth and sixth levels. Finally, a group-theoretic approach based on finite 2-groups and nilpotency establishes that every triangular permutation, and hence its controlled version, belongs to a finite level of the Clifford hierarchy.",
+      "publishedDate": "2026-12-24",
+      "pdfUrl": "https://arxiv.org/pdf/2612.41496v1",
+      "summaryUrl": "https://arxiv.org/abs/2612.41496v1",
+      "category": "quant-ph"
+    },
+    {
       "arxivId": "2612.41356v1",
       "title": "Linear-Time Projection onto the $\\ell_{1,\\infty}$ Norm Ball",
       "authors": [
@@ -193,17 +593,17 @@
       "category": "gr-qc"
     },
     {
-      "arxivId": "2612.40779v1",
+      "arxivId": "2612.40779v2",
       "title": "Distribution-Aware Feature Response Explanations",
       "authors": [
         "Javier Paris-Uhryn",
         "Gonzalo Mart\u00ednez-Mu\u00f1oz",
         "Carlos M. Ala\u00edz"
       ],
-      "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial dependence plot (PDP) or the individual conditional expectation (ICE). However, when features are correlated, PDP evaluates the model on out-of-distribution points, which can make the explanations misleading. This work proposes the local partial dependence plot (l-PDP), a novel technique that uses kernel density estimation to generate a distribution-aware locality. % which yields explanations that better reflect the predictions of the model. Combined with existing feature response profile techniques, this approach provides more realistic and reliable feature explanations. It avoids some previous limitations such as feature dependence, and enables studying the feature response as a statistical distribution rather than a single summary value. Extensions are also proposed to handle classification tasks and to visualize categorical features for PDP and l-PDP. This paper discusses the theoretical strengths and limitations of PDP and l-PDP. Experiments on simulated and real-world datasets illustrate how the proposed approach improves clarity and reliability over previous methods.",
+      "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial dependence plot (PDP) or the individual conditional expectation (ICE). However, when features are correlated, PDP evaluates the model on out-of-distribution points, which can make the explanations misleading. This work proposes the local partial dependence plot (l-PDP), a novel technique that uses kernel density estimation to generate a distribution-aware locality. Combined with existing feature response profile techniques, this approach provides more realistic and reliable feature explanations. It avoids some previous limitations such as feature dependence, and enables studying the feature response as a statistical distribution rather than a single summary value. Extensions are also proposed to handle classification tasks and to visualize categorical features for PDP and l-PDP. This paper discusses the theoretical strengths and limitations of PDP and l-PDP. Experiments on simulated and real-world datasets illustrate how the proposed approach improves clarity and reliability over previous methods.",
       "publishedDate": "2026-12-24",
-      "pdfUrl": "https://arxiv.org/pdf/2612.40779v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.40779v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.40779v2",
+      "summaryUrl": "https://arxiv.org/abs/2612.40779v2",
       "category": "cs.LG"
     },
     {
@@ -1142,387 +1542,7 @@
       "pdfUrl": "https://arxiv.org/pdf/2612.38476v1",
       "summaryUrl": "https://arxiv.org/abs/2612.38476v1",
       "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.38289v1",
-      "title": "Study of $N \u03a9$ dibaryons using a quantum-computing method",
-      "authors": [
-        "S. Kumano"
-      ],
-      "abstract": "As an application of quantum computing to exotic hadrons, $N \u03a9$ dibaryons are investigated by using phenomenological potentials describing the $N$ and $\u03a9$ interaction. This work is not intended to show a supremacy of quantum computers over the classical ones, and it should be considered as the first step toward a possible application to the exotic-hadron field. We test the applicability of the variational quantum eigensolver (VQE) method, which has been used as an established tool for studying quantum many-body systems by quantum computers, with a unitary coupled-cluster (UCC) method for molecular exotic hadrons by taking the $N\u03a9$ dibaryons $n\u03a9^-$ and $p\u03a9^-$ as an example. The binding energies are calculated by using the VQE method with the UCC. As for the basis wave functions, harmonic-oscillator wave functions are used in the variational method. The binding energies of the $N \u03a9$ dibaryon systems, $n\u03a9^-$ and $p\u03a9^-$, are calculated as a function of the oscillator frequency $\u03c9$ using two- and three-qubit quantum circuits with variational parameters. The numerical calculations are done by using two simulators, blueqat and Qiskit. For appropriate $\u03c9$ values, it is possible that realistic binding energies could be obtained for the $N \u03a9$ dibaryons $n\u03a9^-$ and $p\u03a9^-$. However, the calculated binding energies depend much on $\u03c9$ and the number of the qubits, so that improvements of the analysis method are needed to use the quantum computers for exotic hadron systems.",
-      "publishedDate": "2026-12-23",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38289v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38289v1",
-      "category": "hep-ph"
-    },
-    {
-      "arxivId": "2612.38288v1",
-      "title": "Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts",
-      "authors": [
-        "Hengyun Zhou"
-      ],
-      "abstract": "Reducing the depth of quantum circuits is of both fundamental and practical interest: shallow circuits probe the limits of parallel quantum computation while minimizing execution time. Recent work has shown that, with unbounded quantum fanout, any quantum unitary can be implemented in constant depth; however, the spacetime efficiency of such constructions, captured by total circuit size, remains poorly understood. Here, we establish size-accuracy tradeoffs for implementing $n$-qubit multi-controlled Toffoli gates (equivalently, quantum OR gates), a key algorithmic subroutine and foundational building block, in the $\\mathrm{QNC}_f^0$ model of constant-depth quantum circuits with unbounded fanout. For exact implementations and approximations with exponentially small error, we prove a superlinear lower bound on total gate arity, even with unrestricted clean ancillas. Our proof generalizes the light-cone argument by expanding large fanouts into branch histories, isolating many disjoint light cones with few history dependencies, and constructing a witness that separates the circuit from the target gate. Conversely, for superpolynomially small coherent error, we construct constant-depth circuits with linear total gate arity via a linear-size compression to a sublinear-size exact OR based on quantum analogs of locally computable small-bias generators. These results resolve open questions of Hoyer and Spalek and of Takahashi and Tani, revealing tradeoffs between circuit size and accuracy in constant-depth quantum computation.",
-      "publishedDate": "2026-12-23",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38288v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38288v1",
-      "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.38193v1",
-      "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
-      "authors": [
-        "Jack Yang"
-      ],
-      "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
-      "publishedDate": "2026-12-23",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38193v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38193v1",
-      "category": "cond-mat.mtrl-sci"
-    },
-    {
-      "arxivId": "2612.38108v1",
-      "title": "Universality and Equivalence Classes in Machine Learning Dynamics",
-      "authors": [
-        "Chan Li",
-        "Nigel Goldenfeld"
-      ],
-      "abstract": "The law of corresponding states and critical universality represent two distinct organizing principles in statistical physics, yet their manifestations and interplay in learning dynamics remain largely unexplored. By analyzing the effective dynamical partition function of nonlinear random feature models, we establish a dynamical law of corresponding states, where microscopically distinct learning systems with the same dimensionless control parameters follow identical reduced dynamical trajectories, thus elucidating the dynamical origin of the Gaussian equivalence theorem. Whereas corresponding-state equivalence reflects an exact equivalence of the full reduced dynamics, critical universality emerges from the asymptotic irrelevance of microscopic differences to the leading singular behavior near a critical point. Using a renormalization-group-style analysis, we demonstrate this distinction near the double-descent transition, where random feature models and isotropic linear regression belong to the same critical universality class despite their distinct corresponding-state dynamics, as evidenced by identical critical exponents, a scaling function, and a universal amplitude ratio for the generalization error. Our results reveal a hierarchy of universality in learning dynamics, providing a framework for understanding how microscopic complexity gives rise to universal macroscopic behavior.",
-      "publishedDate": "2026-12-23",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38108v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38108v1",
-      "category": "cond-mat.dis-nn"
-    },
-    {
-      "arxivId": "2612.38103v1",
-      "title": "Ultrafast Optical Control of Competing Orders in an Unconventional Superconductor",
-      "authors": [
-        "Apollo Albright",
-        "Benedikt Fauseweh",
-        "Jian-Xin Zhu"
-      ],
-      "abstract": "Future applications, such as quantum computation and sensing, require an ability to control quantum coherence and entanglement in many-electron systems. Unconventional superconductors are a prototypical type of correlated electron systems, which exhibit emergent behavior, resulting from quantum entanglement among interacting electrons. They also feature the competition of superconducting and antiferromagnetic phases. The interplay between these competing order parameters and their nonequilibrium response remain an interesting scientific question. We use time-dependent mean-field simulations of an effective Hubbard model, which captures the antiferromagnetic spin-density wave (SDW) and $d$-wave superconducting (DSC) orderings, subject to an external high-intensity, short-pulse laser field, which drives the system out of equilibrium. Our simulations include the back-action from the photoinduced current density due to the laser pulse. We find that at low applied fields, the order parameters obey a semiclassical linear response described by an AC conductivity at low field amplitudes, whereas at higher fields, they are driven far away from equilibrium, even long after the duration of the pulse, which may indicate a dynamical phase transition in response the laser field stimulus. In addition, at higher field intensities, we also observe higher harmonic generation, characterized by a broadband redistribution of spectral mass in the current emission towards higher frequencies, which saturates once the antiferromagnetic order has melted.",
-      "publishedDate": "2026-12-23",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38103v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38103v1",
-      "category": "cond-mat.supr-con"
-    },
-    {
-      "arxivId": "2612.38088v1",
-      "title": "Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials",
-      "authors": [
-        "Kareem Abdelmaqsoud",
-        "Karim Gadelrab"
-      ],
-      "abstract": "Constructing atomistic phase diagrams traditionally requires running extensive density functional theory (DFT) calculations to train custom interatomic potentials for a given material of interest, which is a time-consuming and computationally intensive bottleneck. Universal machine learning interatomic potentials (uMLIPs) enable phase diagram construction across a broad range of materials without the need to acquire DFT data. Here, we evaluate four uMLIPs by computing the Al--Ge and Al--Si binary phase diagrams alongside the Al--Ge--Si ternary eutectic valley using thermodynamic integration. All four potentials reproduce the overall features of both phase diagrams. PBE-trained potentials underestimate the melting points of Al, Ge and Si and the binary eutectic temperatures. Direct DFT calculations on configurations from the simulations show that most of the Ge and Si error comes from PBE itself, with a smaller but non-negligible contribution from the potentials. Switching the training functional to r$^{2}$SCAN substantially reduces the errors for Ge and Si and brings the binary eutectic temperatures close to experiment, partly through cancellation of errors. Furthermore, uMLIPs qualitatively capture the trend describing the effect of increasing the Si concentration on the ternary eutectic valley. Because of the combined errors of the reference functional, the training-set coverage and the fit quality of the potential, the accuracy of a uMLIP-computed phase diagram cannot be inferred from static benchmarks such as energy and force errors. Phase diagrams therefore provide a demanding, engineering-relevant thermodynamic benchmark that is useful for the development of uMLIPs.",
-      "publishedDate": "2026-12-23",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38088v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38088v1",
-      "category": "cond-mat.mtrl-sci"
-    },
-    {
-      "arxivId": "2612.38056v1",
-      "title": "Understanding API Breaking Changes in Quantum Software: From Empirical Analysis to Agentic Migration",
-      "authors": [
-        "Haruto Ohto",
-        "Yuta Ishimoto",
-        "Shinji Kusumoto"
-      ],
-      "abstract": "Library evolution can introduce breaking changes, requiring client developers to migrate their code. For classical software, prior studies have shown that breaking changes are common, and large language model (LLM) agents have been proposed to migrate the affected clients. However, it remains unclear whether these findings generalize to quantum software, which is built on libraries such as Qiskit, Cirq, and PennyLane. Therefore, we studied the breaking changes of 18 quantum software libraries and evaluated an LLM agent for migration on the clients that these changes affect. Our analysis covered 573 release pairs of these libraries, 15,228 client repositories, and 22 migrations that developers actually performed in these repositories. The results showed that 60.4% of the release pairs contain at least one breaking change. The LLM agent with Claude Sonnet 5.5 produced correct migrations in 64.5% of the runs. In our analysis of the root causes, 14.3% have quantum-specific causes in circuit compilation and measurement statistics. Our findings highlight the prevalence of breaking changes in quantum software libraries. They also suggest that agentic migration requires knowledge of quantum computing as well as information about breaking changes.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38056v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38056v1",
-      "category": "cs.SE"
-    },
-    {
-      "arxivId": "2612.38049v1",
-      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
-      "authors": [
-        "Jakob Johnson",
-        "Tolga Tasdizen"
-      ],
-      "abstract": "Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\\mathrm{U}_{3}\\mathrm{O}_{8}$ precipitation routes. Evaluated on nuclear materials specific benchmarks spanning near-, moderate, and far-OOD shifts, ViM outperforms the prior k-NN density estimation approach across all dataset groups. We also introduce AveViM, a multi-view extension that aggregates virtual logits across multiple SEM magnifications of the same sample. On the hardest near-OOD shifts, AveViM raises AUROC to 95.0, compared with 91.6 for single-view ViM and 84.9 for k-NN. These results show that pairing class-boundary awareness with subspace-based feature analysis yields more reliable OOD detection, a key step toward trustworthy machine learning in nuclear forensics.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38049v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38049v1",
-      "category": "cs.LG"
-    },
-    {
-      "arxivId": "2612.38024v1",
-      "title": "Dissipative Bose-Hubbard with atom pair losses and Quantum Trajectories",
-      "authors": [
-        "Santiago F. Caballero-Ben\u00edtez",
-        "Alejandro Kunold"
-      ],
-      "abstract": "Local two-body losses connect particle depletion to many-body correlations in ultracold lattice gases. We investigate initially unit-filled one-dimensional Bose--Hubbard lattices of $N_s$ sites with periodic boundaries using direct Lindblad integration, quantum trajectories, and a self-consistent single-site Gutzwiller mean-field description. Direct and trajectory calculations show very good quantitative agreement for occupations, number fluctuations, and condensate occupation per site in small lattices. At a fixed observation time, increasing tunneling produces greater depletion and number fluctuations. For each loss rate, the occupation and fluctuation curves nearly coincide across seven to thirteen sites. Subtracting the finite-size baseline $1/N_s$ from the condensate occupation $f_c$ and dividing by $1-1/N_s$ produces a close collapse of its curves across these sizes at each fixed loss rate. Matrix-free propagation and particle-number sector reduction support efficient calculations, with GPU benchmarks showing runtime reductions of approximately $4$--$33$ and smaller active propagation working sets for trajectories at the reported settings. Our findings point to regimes with suppressed loss and occupation fluctuations, suggesting that control of tunneling, interactions, and dissipation could help stabilize atomic platforms for quantum computing and mitigate relevant noise. The numerical strategies also offer prospects for more efficient simulations of other correlated atomic systems.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.38024v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.38024v1",
-      "category": "cond-mat.quant-gas"
-    },
-    {
-      "arxivId": "2612.37987v1",
-      "title": "A locking-robust quantum finite element formulation for nearly incompressible elasticity",
-      "authors": [
-        "K. Solanki"
-      ],
-      "abstract": "This manuscript examines how the volume constraint in nearly incompressible elasticity influences the quantum solution of the finite element equations. Interpolating pressure independently of displacement alleviates volumetric locking and leads to an indefinite system of equations. A first-order formulation is developed in which the displacement derivatives enter through maps from the nodes to the integration points. Displacement is represented on a sequence of nested grids, and the lumped mass matrix provides a local scaling for pressure. For a square clamped along one edge, the nonzero eigenvalue magnitudes remain bounded above and away from zero with increasing bulk modulus and mesh refinement, provided the mixed approximation satisfies the inf-sup condition. For a prescribed traction, the normalization required to compute the work on a quantum computer depends on whether the integration point variables are retained. Direct products of the finite element maps give a normalization proportional to the number of auxiliary grids. Retaining the integration point variables reduces this dependence to the square root of the number of grids. Although the smallest nonzero eigenvalue magnitude decreases in the first-order formulation, the reduction in normalization more than compensates for this change on all the meshes examined. Both representations give the same discrete compliance.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37987v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37987v1",
-      "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.37977v1",
-      "title": "Revisiting special quasirandom structures and small sets of ordered structures",
-      "authors": [
-        "Gus L. W. Hart",
-        "David Reith"
-      ],
-      "abstract": "Special quasirandom structures (SQSs) model a random alloy with one small ordered cell. Small sets of ordered structures (SSOSs) model it with a few cells, each with a weight. Both are usually chosen by matching cluster correlations, because computing the energies of many candidate cells with density functional theory (DFT) has been too expensive. Universal machine-learned interatomic potentials (uMLIPs) now agree with DFT about as closely as two DFT databases agree with each other, and they are much cheaper. With two uMLIPs we computed the energies of about 70,000 ordered cells for each of 164 binary alloys and 1,100 alloys of three to five species (nearly 90 million cells in all), and fitted a cluster expansion to each alloy. We choose each SQS by its error in the energy over many alloys on the same lattice. For an alloy not used in the choice, a small SQS chosen this way has a typical error of 0.02 to 0.13 standard deviations of the alloy's formation energies, at compositions from $x = 1/8$ to $7/8$. It is at least as accurate as an SQS of the same size chosen by any of the correlation-based criteria we tried. Equal weights on a suitable set of correlation shells do as well on FCC and BCC, but the right set is not known in advance, and on HCP every set we tried is worse. For three to five species an SSOS is usually more accurate than one SQS, at a higher cost. We provide a library of recommended SQSs and SSOSs, with the error to expect for an untested alloy.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37977v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37977v1",
-      "category": "cond-mat.mtrl-sci"
-    },
-    {
-      "arxivId": "2612.37961v1",
-      "title": "Generative sea ice forecasting with data-driven weather ensembles",
-      "authors": [
-        "Andrew McDonald",
-        "Jonathan Smith",
-        "J. Scott Hosking",
-        "Andrew Fleming",
-        "Richard E. Turner"
-      ],
-      "abstract": "Ships in polar waters plan their routes around and among sea ice features that can shift by several kilometres overnight. Yet operational high-resolution sea ice forecasts are scarce, often deterministic and mostly limited to the Arctic, leaving ships outside well-travelled waters largely in the dark. Here we present Nilas, a generative flow matching model that produces 16-member, 15-day ensemble forecasts of daily sea ice concentration at 6.25 km resolution. Trained on two decades of satellite sea ice observations and atmospheric reanalysis, Nilas is driven at inference time by an AI weather ensemble and runs in minutes on a single GPU. Over two years of forecasts in the Barents and Weddell regions, Nilas reduces the continuous ranked probability score (CRPS) by 29-57% relative to operational systems when verified against the satellite retrievals on which it is trained. Verified against independent ice charts in the Barents region, its CRPS is lower than that of every physics-based system. Individual ensemble members there stay sharp, retaining 88% of the observed ice-edge length at day 10 compared with 51% for a deterministic machine learning baseline. An early version of Nilas was used aboard the RRS Sir David Attenborough in December 2025; routes planned retrospectively on Nilas forecasts for a key passage of that cruise would have saved up to 11 hours and 21 tonnes of fuel compared with routes planned on the latest satellite observations. Weather forcing in Nilas reduces forecast error by up to a third compared with a model trained only on ice, and the weather model used for forcing can be exchanged without retraining. Our findings underscore the wider potential for a modular approach to data-driven Earth system modelling, in which a small, specialised model draws on AI weather forecasts to predict another weather-driven component.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37961v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37961v1",
-      "category": "physics.ao-ph"
-    },
-    {
-      "arxivId": "2612.37931v1",
-      "title": "Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields",
-      "authors": [
-        "Joshua Futterer",
-        "Johannes Mae\u00df",
-        "J. Thorben Frank",
-        "Klaus-Robert M\u00fcller",
-        "Wolfgang Wenzel",
-        "Stefan Chmiela"
-      ],
-      "abstract": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations. Learning from increasingly diverse chemical environments requires greater model capacity. The resulting increase in inference cost, however, limits the system sizes and simulation times accessible to molecular dynamics. We address the architectural origin of this trade-off and reconsider how model capacity is allocated within equivariant architectures. Our analysis identifies atom-wise transformations as a particularly effective target for scaling, leading us to develop the tensor-attention stack (TAS) as a general mechanism for efficiently increasing the representational capacity of equivariant architectures. Across four representative state-of-the-art MLFFs, TAS substantially shifts the accuracy--cost frontier, enabling 2--10 times faster force evaluations than conventional message-width scaling at equal or better accuracy. These gains extend beyond the molecular environments encountered during training and translate into improved predictions of vibrational frequencies and intermolecular interaction energies. Models incorporating TAS further reproduce emergent condensed-phase properties and enable nanosecond-scale simulations of water transport in an aquaporin membrane system.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37931v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37931v1",
-      "category": "physics.chem-ph"
-    },
-    {
-      "arxivId": "2612.37905v1",
-      "title": "A unified mathematical framework for tipping",
-      "authors": [
-        "Hao Wang",
-        "Jacob Serpico",
-        "Shohel Ahmed",
-        "Tao Feng",
-        "Shan Gao"
-      ],
-      "abstract": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines. Conflating distinct dynamical mechanisms obscures both risk assessment and the design of reliable diagnostics. This review bridges these gaps by establishing a unified framework for the five principal drivers of critical transitions: bifurcation, rate, noise, phase, and frequency. We integrate tools from dynamical systems, including normal forms, perturbation theory, and large deviation theory, to emphasize that tipping risk is governed not only by local linear stability but by basin geometry, transient pathways, and forcing time scales, which also determine when classical early warning signals are expected to fail, particularly in high-dimensional or rate-dependent systems, and address the diagnostic challenge of distinguishing genuine stable states from \"long transients\" (e.g., ghost attractors) that mimic stability. We propose complementary machine learning strategies to resolve these ambiguities. Through selected case studies, we illustrate the practical implications of basin geometry and transient mimicry. We conclude with open mathematical and computational problems, providing applied mathematicians and domain researchers with a coherent foundation for linking observed transitions to their underlying mechanisms.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37905v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37905v1",
-      "category": "math.DS"
-    },
-    {
-      "arxivId": "2612.37864v1",
-      "title": "Predicting Correlated Disordered Nanowire Networks from Local to Global Heterogeneity",
-      "authors": [
-        "Linlin Sun",
-        "Xiongye Xiao",
-        "Alain Kardar",
-        "Wenbing Wu",
-        "Sangwok Bae",
-        "Paul Bogdan",
-        "Xiaoming Mao",
-        "Nicholas A. Kotov"
-      ],
-      "abstract": "Complex materials with correlated disorder lack the spatial periodicity needed to predict their macroscopic organization by infinite space-filling operation common for crystalline structures. Here, we introduce a graph-theoretical framework enabling local-to-global structural prediction in such materials filling arbitrary large space. Using silver nanowire networks as a model system, we identify scale-dependent topological relationships and spatial correlations that govern their organization across multiple length scales. Incorporating these relationships into a graph growth model enables accurate reconstruction of large-area networks from limited electron microscopy data, outperforming conventional random-network models and image-based machine learning approaches. Importantly, the model predicts the size distribution and occurrence of rare mesoscale defects that cannot be identified from local observations. This approach establishes a mathematical foundation for predicting complex material architectures with correlated disorder.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37864v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37864v1",
-      "category": "cond-mat.mtrl-sci"
-    },
-    {
-      "arxivId": "2612.37858v1",
-      "title": "SIMAP: A Large-Scale Sample-Based Instrument Dataset",
-      "authors": [
-        "Haokun Tian",
-        "Stefan Lattner",
-        "Charalampos Saitis"
-      ],
-      "abstract": "We introduce the SIMAP dataset, comprising 97,494 sample-based, MIDI-controlled instruments and labels, together with a Python synthesis interface for fast audio rendering. The instruments are sourced from the Musical Artifacts platform and processed through a series of filtering and deduplication steps. We provide train, validation, and test splits, along with three curated subsets covering General MIDI instruments, instruments with verified text labels, and world instruments, containing 4,212, 6,904, and 128 instruments, respectively. The synthesis interface supports SoundFont and SFZ formats and is efficient enough to render audio samples on-the-fly during model training.   To evaluate the audio distribution offered by SIMAP, we compare samples rendered from SIMAP with those from four well-known datasets: the RWC Instruments Database, NSynth, Synth1B1, and FSD50K. By evaluating the extent to which each dataset covers the others, we find that SIMAP ranks first in its coverage of NSynth, Synth1B1, and FSD50K, and second in its coverage of the RWC Instruments Database. We further demonstrate the use of SIMAP for training models that infer instrument identity from audio. Using the same training recipe and varying only the training dataset (SIMAP or NSynth), we evaluate the resulting models on unseen data from the RWC Instruments Database using a same-instrument retrieval task. The model trained on SIMAP achieves a mAP of 20.5%, compared with 15.4% for the model trained on NSynth, demonstrating the improved generalisation enabled by SIMAP.   By releasing this dataset, we hope to support not only audio machine learning but also the broader use of synthesised samples in research, such as listening studies in perceptual and cognitive experiments.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37858v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37858v1",
-      "category": "cs.SD"
-    },
-    {
-      "arxivId": "2612.37832v1",
-      "title": "Machine-learning-guided simplification of spinor-helicity expressions",
-      "authors": [
-        "Gudrun Heinrich",
-        "Yingxuan Xu",
-        "Chenyang Zhang"
-      ],
-      "abstract": "The spinor-helicity formalism often provides remarkably compact representations of scattering amplitudes, but finding these forms can be challenging. We present a codebase combining exact symbolic simplification with graph-neural-network-guided Monte Carlo tree search (GNN-MCTS), which explores transformation sequences beyond the reach of greedy simplification. A curriculum-based training strategy allows the model to learn from successful searches and progressively tackle more difficult problems. We demonstrate the capabilities of the codebase on five- and six-gluon tree amplitudes and generalized unitarity cuts arising in multi-loop calculations. In particular, an expression from a three-loop five-point calculation is simplified from 134,577 to 12 terms, illustrating the potential of the method for challenging amplitude calculations.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37832v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37832v1",
-      "category": "hep-ph"
-    },
-    {
-      "arxivId": "2612.37819v2",
-      "title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
-      "authors": [
-        "Francesco Nappi",
-        "Mirko Arienzo",
-        "David C. Malaspina",
-        "Matthew Kiser",
-        "Martin Kliesch",
-        "Fedor \u0160imkovic"
-      ],
-      "abstract": "Quantum computers can prepare trial states that guide classical auxiliary-field quantum Monte Carlo and thereby reduce its bias. The trial state enters only through its overlaps with Slater determinants, which are estimated from randomized measurements. So far, this readout has been the bottleneck: its classical post-processing becomes prohibitively expensive beyond a few tens of qubits. Here, we show that random orbital rotations, which conserve the particle number, yield complex-valued overlaps without ancillary qubits and admit error mitigation with rigorous guarantees. Rotating the two spin species separately further halves the number of gates and allows errors to be detected in each spin sector. At equal statistical accuracy, these measurements reduce the classical cost by up to three orders of magnitude compared to previous approaches, with the largest gains achieved when few electrons occupy many orbitals. On a superconducting quantum processor, we perform the largest quantum--classical Monte Carlo calculation to date in which the measurement data directly guide the walkers, computing the barrier of a Diels--Alder reaction from trial states prepared on $36$ qubits in a basis of $552$ orbitals. These results pave the way for quantum-enhanced simulations of larger molecules.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37819v2",
-      "summaryUrl": "https://arxiv.org/abs/2612.37819v2",
-      "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.37729v1",
-      "title": "Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination",
-      "authors": [
-        "Michail Katidis",
-        "Santosh Kumar",
-        "Yuping Huang"
-      ],
-      "abstract": "Spatial entanglement provides a valuable resource for accessing high dimensional quantum correlations, with potential applications in quantum information processing and computing. Here, we experimentally demonstrate a measurement scheme for estimating the distance between different patterns, using the spatial correlations of spontaneous parametric down-conversion (SPDC) biphotons. We define a heuristic distance between randomly rotated Hermite--Gaussian mode bases, which is calculated by experimentally measuring the coincidence to accidental ratio and is consistent with the theoretical distance calculation. The protocol is sensitive to small fluctuations of the projected modes, and compresses the measured information into a compact distance metric without any filtering or correction. We further show that the distortion of the compressed distance follows the Johnson--Lindenstrauss scaling and reaches the experimental noise floor at $K_{\\min} \\approx 20$ projections. The distance information can act as a building block of a kernel function with the projection matrix playing the role of the learned feature map, which opens a pathway to quantum enhanced machine learning algorithms.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37729v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37729v1",
-      "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.37718v1",
-      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-      "authors": [
-        "Mehrdad Mohammadi",
-        "Douglas G. Simpson"
-      ],
-      "abstract": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37718v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37718v1",
-      "category": "stat.ML"
-    },
-    {
-      "arxivId": "2612.37711v1",
-      "title": "Lower Bounds for the Weisfeiler--Leman Algorithm via Implicit Parity Systems",
-      "authors": [
-        "Radu Curticapean",
-        "Mingjun Liu",
-        "Daniel Neuen",
-        "Tim Seppelt"
-      ],
-      "abstract": "The $k$-dimensional Weisfeiler--Leman algorithm ($k$-WL) is a simple combinatorial algorithm that was originally designed as a heuristic for the graph isomorphism problem, but which also has surprising connections to areas such as logic, homomorphism counts, linear programming, proof complexity, (symmetric) algebraic complexity, and machine learning. In this work, we obtain several new lower bounds in the context of WL:   For every fixed $k \\geq 3$, whether two given graphs $G_0,G_1$ are distinguished by $k$-WL cannot be decided (unconditionally) in time $O(n^{k-1-\\varepsilon})$ for any $\\varepsilon > 0$. This lower bound almost matches the classical upper bound of $O(n^{k+1}\\log n)$. Also, when $k$ is part of the input, the problem is EXPTIME-complete and XP-complete.   The iteration number of $k$-WL is $\u03a9(n^{k-1})$. This improves over a previous lower bound of $\u03a9(n^{k/2})$ [JACM 2025] and precisely matches a recently obtained upper bound.   We obtain an almost optimal lower bound of $2^{\u03a9(n^{k-1})}$ on the witness size for homomorphism indistinguishability over the class of graphs of treewidth at most $k$, which is known to characterize $k$-WL.   All results are obtained via a unified framework. We introduce the notion of implicit parity systems, which are succinctly represented equation systems over $\\mathbb{F}_2$. For each implicit parity system with $k$ coordinate blocks, we construct a pair of graphs such that $k$-WL exactly simulates a unit propagation process of the underlying equation system. This unit propagation process is sufficiently general to allow modeling of arbitrary computations. We expect this machinery to have further applications in related areas such as proof complexity.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37711v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37711v1",
-      "category": "cs.CC"
-    },
-    {
-      "arxivId": "2612.37703v1",
-      "title": "Economised open path integrals for nuclear momentum distributions",
-      "authors": [
-        "Hengtai Zheng",
-        "David Manolopoulos",
-        "Michele Ceriotti"
-      ],
-      "abstract": "We extend the economised path integral approach to the calculation of quantum momentum distributions using open paths. The internal normal-mode frequencies of the open path are determined by jointly fitting its harmonic mean-square radius of gyration and end-to-end variance over the range of physical frequencies of the system of interest. The construction retains the open-chain normal-mode transformation and the standard estimators of the Trotter open path integral, preserving the symmetry of the open chain polymer spring matrix exactly. The resulting harmonic fitting errors decrease substantially faster with bead number than those obtained using Trotter frequencies over the range examined. We test the method on a one-dimensional quartic oscillator and on proton momentum distributions in hexagonal ice at $271\\,\\mathrm{K}$. For the quartic oscillator, 8 Eco beads give agreement with a diagonalisation benchmark comparable to that obtained with 32 Trotter beads. For hexagonal ice, the 16-bead Eco distribution closely follows the converged 64-bead Trotter momentum distribution. Using a machine-learned interatomic potential, we apply the method to water confined in MOF-801 and to the ferroelectric material potassium dihydrogen phosphate (KDP). These applications find little impact of water crowding on the radial proton momentum distribution in MOF-801 and no evidence of a secondary maximum in the momentum profile along the hydrogen bond in KDP.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37703v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37703v1",
-      "category": "physics.chem-ph"
-    },
-    {
-      "arxivId": "2612.37649v1",
-      "title": "Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation",
-      "authors": [
-        "Alexandre Perrin",
-        "J\u00e9r\u00e9mie Messud",
-        "S\u00e9bastien Burdin",
-        "Matthieu Sauban\u00e8re"
-      ],
-      "abstract": "Quantum Krylov diagonalization (QKD) is a candidate for ground-state energy estimation on early fault-tolerant quantum computers, but suffers from an ill-conditioned generalized eigenvalue problem. Orthogonal QKD (OQKD) overcomes this challenge by preparing orthonormal Lanczos vectors, at the price of a block encoding of the Hamiltonian $H$. In this paper we propose an implementation of OQKD in which the only quantum operation is the unitary propagator $U=e^{-i\u03c4H}$. Applied to $U$ instead of $H$, the Lanczos construction is driven by the Szeg\u0151 recursion for orthogonal polynomials on the unit circle, with one complex expectation value per iteration. We call this approach orthogonal quantum Szeg\u0151 diagonalization (OQSD). Interestingly, we show that quantum phase estimation (QPE) can be related to an OQSD recursion evaluated as if the time-evolved states were orthonormal, and that its outcome probabilities depend on the same spectral moments as the Szeg\u0151 recursion. Practically, we show that a few iterations of OQSD can prepare a QPE initial state that reduces the total time of QPE by a factor of ten to a few hundred on a 14-site Hubbard chain and a $4\\times6$ $J_1$-$J_2$ model, without prior knowledge of the ground-state energy. OQSD and real-time QKD, which use the same propagator, are complementary: OQSD needs no threshold on small overlap-matrix eigenvalues and converges with shallower circuits, down to ground-state weights of $10^{-20}$, with a number of shots that can approach the $w_0^{-1}$ scaling of QPE, whereas real-time QKD needs fewer shots when the circuit depth is not limited.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37649v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37649v1",
-      "category": "quant-ph"
-    },
-    {
-      "arxivId": "2612.37641v1",
-      "title": "Unified Adversarial Discovery of Discrete and Continuous Symmetries",
-      "authors": [
-        "Nikhil Khatri",
-        "Jules Desai",
-        "Vincent Wang-Ma\u015bcianica",
-        "Stefan Zohren"
-      ],
-      "abstract": "Knowing the symmetries of data enables the creation of machine learning models with stronger inductive biases, better sample efficiency, and improved generalisation. But often, little is known about them a priori (their group structure and whether they are continuous or discrete). Such symmetries must, therefore, be discovered from data directly. Existing discovery methods, adversarial or generative, require the symmetry regime to be specified in advance, or require some user-provided hypothesis group. We introduce a single adversarial framework that discovers the Lie algebra generators of both discrete and continuous symmetries without any priors on the regime. Our method parameterises generator coefficients with a learned soft quantiser, where step size and sharpness can adapt smoothly between the discrete and continuous cases. We show that a purely adversarial objective cannot distinguish the true symmetry group from any of its subgroups. We resolve this with a discriminator-gated push term that moves training away from the identity, switching off once a symmetry is accepted. Our method recovers cyclic and continuous rotation groups and the Lorentz group, on point clouds, particle physics data and rotated images, and produces invariant classifiers on rotated MNIST that outperform existing symmetry discovery methods.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37641v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37641v1",
-      "category": "cs.LG"
-    },
-    {
-      "arxivId": "2612.37614v1",
-      "title": "Multimodal Autonomous Exploration of the Time-Temperature Parameter Space for Thin-Film Solid-State Metal Dealloying",
-      "authors": [
-        "Cheng-Chu Chung",
-        "Ruipeng Li",
-        "Siyu Wu",
-        "Honghu Zhang",
-        "Phillip M. Maffettone",
-        "Marcus M. Noack",
-        "Carly Zincone",
-        "Kim Kisslinger",
-        "Sheng Zhang",
-        "Fernando Camino",
-        "Ming Lu",
-        "Nikhil Tiwale",
-        "Bruce Ravel",
-        "Kevin G. Yager",
-        "Yu-chen Karen Chen-Wiegart"
-      ],
-      "abstract": "Thin-film solid-state metal dealloying (SSMD) produces nanostructures through selective diffusion, but the processing conditions that govern their formation remain difficult to identify experimentally. Here, a multimodal workflow was developed in which autonomous experiments with in-situ grazing-incidence small- and wide-angle X-ray scattering explored a time-temperature space, and the selected conditions triggered X-ray absorption near-edge structure spectroscopy and electron microscopy. In Sc/V-Mn/Sc, oxidation-driven phase separation formed V-rich nanoscale domains without Mn-Sc interdiffusion. In Cr/Cu-Ni/Cr, dealloying proceeded mainly through Ni diffusion into the Cr layers, forming an interconnected Ni(Cr) nanostructure. Autonomous mapping of Cr/Cu-Ni/Cr identified a morphological transition above 700 \u00b0C and further growth after 2000 seconds. Autonomous decision-making jointly driven by three X-ray signals across two synchrotron beamlines was also demonstrated. This approach enables efficient exploration of irreversible materials transformations and provides informative data for machine-learning-guided materials design.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37614v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37614v1",
-      "category": "cond-mat.mtrl-sci"
-    },
-    {
-      "arxivId": "2612.37588v1",
-      "title": "Digital quantum simulation of thermal relaxation asymmetries and a quantum Otto engine on IBM quantum processors",
-      "authors": [
-        "Victoria Dordyay",
-        "Enrique Arroyo",
-        "Daniel Manzano"
-      ],
-      "abstract": "However, digital quantum computers natively implement unitary gates, so simulating dissipative dynamics requires embedding non-unitary maps in a larger Hilbert space. Here we combine a Choi-Kraus decomposition of the thermal relaxation map, a unitary dilation of each Kraus operator, state purification and single-qubit tomography into a circuit pipeline, and run it on IBM Quantum superconducting processors. We compare the heating and cooling of a qubit in two- and three-temperature quench protocols, in which the initial states are equidistant from the final one, and we implement a single-qubit quantum Otto cycle. On IBM Aachen, heating is faster than cooling in all three heating-cooling comparisons, as in the exact solution: the exact ratio of thermalisation times is 3.5 towards the common bath (hardware: at least 4.0) and 7.7 in the two-temperature protocol (hardware: 10.4), with the hardware cooling curves about 1.5 times slower than the exact ones. The Otto cycle delivers a net work of 0.399 per cycle (in units of $\\hbar \u03c9$), about $90\\%$ of the theoretical value, with efficiency 0.30. These results allow us to benchmark the pipeline and the effect of hardware noise on thermodynamic observables.",
-      "publishedDate": "2026-12-22",
-      "pdfUrl": "https://arxiv.org/pdf/2612.37588v1",
-      "summaryUrl": "https://arxiv.org/abs/2612.37588v1",
-      "category": "quant-ph"
     }
   ],
-  "fetchedAt": "2026-12-28T20:27:44.815777Z"
+  "fetchedAt": "2026-12-29T03:18:46.683117Z"
 }
